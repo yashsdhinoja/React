@@ -6,5 +6,5 @@ import LogicForm from './LogicForm.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <LogicForm />
-  </StrictMode>,
+  </StrictMode>
 )
