@@ -1,0 +1,101 @@
+/* Main scoreboard card container */
+.scoreboard-container {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background-color: #1b263b;
+    color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.title {
+    margin-top: 0;
+    color: #e0e1dd;
+    letter-spacing: 1px;
+}
+
+/* Digital score display box */
+.score-display {
+    background-color: #0d1b2a;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #415a77;
+}
+
+.main-score {
+    font-size: 48px;
+    font-weight: bold;
+    color: #00f5d4;
+}
+
+.overs-text {
+    font-size: 18px;
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+/* All out alert message */
+.all-out-banner {
+    background-color: #d90429;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Grid layout for scoring buttons */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Base button styling */
+.btn {
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.run-btn {
+    background-color: #415a77;
+    color: white;
+}
+
+.boundary-btn {
+    background-color: #2b9348;
+    color: white;
+}
+
+.extra-btn {
+    background-color: #f77f00;
+    color: white;
+    grid-column: span 2;
+}
+
+.wicket-btn {
+    background-color: #d90429;
+    color: white;
+    grid-column: span 2;
+}
+
+.reset-btn {
+    width: 100%;
+    background-color: #6c757d;
+    color: white;
+    margin-top: 5px;
+}

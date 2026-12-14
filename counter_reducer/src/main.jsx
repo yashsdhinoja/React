@@ -1,10 +1,11 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+// Import the CounterReducer component using a relative path
+import CounterReducer from './CounterReducer.jsx';
 
+// Mount the component inside the 'root' DOM element
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
-  </StrictMode>,
-)
+    <CounterReducer />
+  </StrictMode>
+);
